@@ -29,3 +29,7 @@ En el menú podemos navegar a diferentes paginas. Como los personajes, los perso
 
 ![](https://github.com/JesusSR95/Tekken/blob/master/capturas/menu.png)
 
+Una vez dentro de la pantalla de mis personajes, nos mostrará los personajes que tenemos añadido a favoritos. Podemos entrar a la informacion del personaje como hicimos anteriormente en la pantalla de personajes.
+
+![](https://github.com/JesusSR95/Tekken/blob/master/capturas/favoritos.png)
+
