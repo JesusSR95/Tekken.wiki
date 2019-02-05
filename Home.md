@@ -33,3 +33,6 @@ Una vez dentro de la pantalla de mis personajes, nos mostrará los personajes qu
 
 ![](https://github.com/JesusSR95/Tekken/blob/master/capturas/favoritos.png)
 
+La base de datos está formada de la siguiente forma:
+
+![](https://github.com/JesusSR95/Tekken/blob/master/capturas/basededatos.png)
